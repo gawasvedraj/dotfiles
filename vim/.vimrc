@@ -1,7 +1,7 @@
 silent! set termguicolors
 set background=dark
-silent! colorscheme gruvbox
-command! InstallGruvbox !git clone https://github.com/gawasvedraj/gruvbox-vim.git ~/.vim/pack/default/start/gruvbox
+silent! colorscheme gruvbox8
+command! InstallGruvbox !git clone --depth 1 https://codeberg.org/lifepillar/vim-gruvbox8 ~/.vim/pack/default/start/gruvbox8
 
 set number
 set showmode
